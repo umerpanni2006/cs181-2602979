@@ -2,7 +2,7 @@
 
 **Name:** Muhammad Umer Khan Panni
 **Roll number:** 2602979
-**Section:** A
+**Section:**BS CS-A
 
 **Topic:** Novella, an online website to buy books.  
 A small online bookshop with a searchable shelf, a bag that remembers your picks, and a contact form.
