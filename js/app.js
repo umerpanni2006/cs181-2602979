@@ -86,6 +86,9 @@ if (clearBtn) {
     updateCartUI();
   });
 }
+// ---------- Checkout ----------
+const checkoutBtn = $("#checkout");
+
 
 
 // ---------- Load books and build cards (fetch + DOM) ----------
