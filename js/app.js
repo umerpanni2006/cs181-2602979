@@ -89,7 +89,7 @@ if (clearBtn) {
 // ---------- Checkout ----------
 const checkoutBtn = $("#checkout");
 const checkoutMsg = $("#checkout-msg");
-
+if (checkoutBtn && checkoutMsg) {
 
 
 // ---------- Load books and build cards (fetch + DOM) ----------
