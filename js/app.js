@@ -96,7 +96,9 @@ if (checkoutBtn && checkoutMsg) {
         checkoutMsg.textContent = "Your bag is empty. Add a book first.";
               return;
       }
-      
+       const total = books.reduce((sum, b) => sum + b.price, 0);
+    
+
 
 
 // ---------- Load books and build cards (fetch + DOM) ----------
