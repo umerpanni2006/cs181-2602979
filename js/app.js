@@ -101,6 +101,7 @@ if (checkoutBtn && checkoutMsg) {
     writeStore(CART_KEY, "[]");
     updateCartUI();
   });
+}
 
 // ---------- Load books and build cards (fetch + DOM) ----------
 const grid = $("#book-grid");
