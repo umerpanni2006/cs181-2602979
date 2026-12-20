@@ -94,6 +94,9 @@ if (checkoutBtn && checkoutMsg) {
     const books = getCart().map((id) => allBooks.find((b) => b.id === id)).filter(Boolean);
       if (books.length === 0) {
         checkoutMsg.textContent = "Your bag is empty. Add a book first.";
+              return;
+      }
+      
 
 
 // ---------- Load books and build cards (fetch + DOM) ----------
