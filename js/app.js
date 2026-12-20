@@ -90,6 +90,8 @@ if (clearBtn) {
 const checkoutBtn = $("#checkout");
 const checkoutMsg = $("#checkout-msg");
 if (checkoutBtn && checkoutMsg) {
+    checkoutBtn.addEventListener("click", () => {
+    const books = getCart().map((id) => allBooks.find((b) => b.id === id)).filter(Boolean);
 
 
 // ---------- Load books and build cards (fetch + DOM) ----------
