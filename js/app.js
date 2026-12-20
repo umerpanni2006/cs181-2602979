@@ -86,6 +86,7 @@ if (clearBtn) {
     updateCartUI();
   });
 }
+
 // ---------- Checkout ----------
 const checkoutBtn = $("#checkout");
 const checkoutMsg = $("#checkout-msg");
