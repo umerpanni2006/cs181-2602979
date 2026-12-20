@@ -97,6 +97,9 @@ if (checkoutBtn && checkoutMsg) {
               return;
       }
        const total = books.reduce((sum, b) => sum + b.price, 0);
+    checkoutMsg.textContent = `Order placed: ${books.length} book${books.length === 1 ? "" : "s"}, total Rs. ${total}. Thank you for shopping at Novella!`;
+    
+
     
 
 
