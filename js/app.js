@@ -100,12 +100,7 @@ if (checkoutBtn && checkoutMsg) {
     checkoutMsg.textContent = `Order placed: ${books.length} book${books.length === 1 ? "" : "s"}, total Rs. ${total}. Thank you for shopping at Novella!`;
     writeStore(CART_KEY, "[]");
     updateCartUI();
-
-
-
-    
-
-
+  });
 
 // ---------- Load books and build cards (fetch + DOM) ----------
 const grid = $("#book-grid");
