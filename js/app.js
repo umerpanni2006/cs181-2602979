@@ -88,6 +88,7 @@ if (clearBtn) {
 }
 // ---------- Checkout ----------
 const checkoutBtn = $("#checkout");
+const checkoutMsg = $("#checkout-msg");
 
 
 
